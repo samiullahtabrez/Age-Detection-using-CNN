@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+torch>=2.4
+timm>=0.8
+albumentations
+opencv-python
+numpy
+pillow
+scikit-learn
+onnxruntime
+python-multipart
+torchvision

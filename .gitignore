@@ -1,0 +1,6 @@
+__pycache__/
+*.pth
+checkpoints/
+*.onnx
+__pycache__/
+*.pyc
